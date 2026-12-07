@@ -3,15 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Solveiga's Job Board</title>
+<title>☀️ Solveiga's Job Board</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☀️</text></svg>">
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root {
-  --bg: #f6f2ec; --surface: #fffdf9; --ink: #1f1d1a; --muted: #6b655c; --line: #e4ddd2;
-  --accent: #2f6b5a; --accent-soft: #e2efe9;
+  --bg: #fbf5e9; --surface: #fffdf8; --ink: #1f1d1a; --muted: #6b655c; --line: #eadfc8;
+  --accent: #b8620f; --accent-soft: #fcebd3;
   --a: #2f6b5a; --a-bg: #e2efe9; --b: #2c5d8f; --b-bg: #e3ecf6; --c: #8a6a1f; --c-bg: #f5ecd6;
   --warn: #9a4a2a; --warn-bg: #f7e4da;
   --radius: 12px;
@@ -63,12 +64,19 @@ tr:last-child td { border-bottom: none; }
 .ok { color: var(--a); } .fail { color: var(--warn); }
 details summary { cursor: pointer; font-family: Fraunces, Georgia, serif; font-size: 22px; margin: 32px 0 12px; }
 footer { margin-top: 40px; color: var(--muted); font-size: 13px; }
+.sun { display: inline-block; animation: spin 40s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .sun { animation: none; } }
+header { padding: 28px 24px; margin: -8px -8px 0; border-radius: 20px; background: radial-gradient(120% 140% at 0% 0%, #ffe3a8 0%, #fdf0d8 45%, transparent 75%); }
+@media (prefers-color-scheme: dark) { header { background: radial-gradient(120% 140% at 0% 0%, #4a3511 0%, #2a2216 45%, transparent 75%); } }
+.job { transition: transform .15s ease, box-shadow .15s ease; }
+.job:hover { transform: translateY(-1px); box-shadow: 0 6px 18px rgba(120, 80, 20, .08); }
 </style>
 </head>
 <body>
 <div class="wrap">
   <header>
-    <h1>Solveiga's Job Board</h1>
+    <h1><span class="sun" aria-hidden="true">☀️</span> Solveiga's Job Board</h1>
     <p id="subtitle">Weekly scan for communications, brand, content, campaign and event marketing roles. Copenhagen area and remote. Every listing is checked live before it lands here.</p>
   </header>
 
