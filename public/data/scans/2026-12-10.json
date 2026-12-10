@@ -1,0 +1,301 @@
+{
+ "meta": {
+  "lastScan": "2026-12-10",
+  "gradeA": 2,
+  "gradeB": 9,
+  "passedVerification": 12,
+  "notes": "Start with Pandora's permanent Specialist, Brand Strategy (your dream company) and the Novo Nordisk corporate brand role, which publishes a salary inside your range. Five roles from last week have closed and are off the board; Demant's Communication Partner closes today."
+ },
+ "health": [
+  {
+   "source": "LinkedIn (Copenhagen area and EU remote)",
+   "actor": "curious_coder/linkedin-jobs-scraper",
+   "status": "ok",
+   "items": 288,
+   "notes": "17 searches over 8 days, 288 unique. 127 dropped as Danish-language, 31 outside the Copenhagen area, 54 off-role titles, 4 already on the board; EU remote results were all country-bound or needed German, Dutch or medical background. 8 new roles checked live, all open"
+  },
+  {
+   "source": "Jobindex",
+   "actor": "blackfalcondata/jobindex-scraper",
+   "status": "ok",
+   "items": 94,
+   "notes": "All six English queries ran (Greater Copenhagen). Mostly Danish-language ads; Polar Latitudes and Arla checked live"
+  },
+  {
+   "source": "The Hub",
+   "actor": "WebFetch",
+   "status": "ok",
+   "items": 30,
+   "notes": "Learningbank and Understory product marketing roles; Photoncycle Storyteller needs excellent written Danish"
+  },
+  {
+   "source": "climate.jobs Denmark",
+   "actor": "WebFetch",
+   "status": "ok",
+   "items": 7,
+   "notes": "Nothing new in your lane"
+  },
+  {
+   "source": "Dream company career pages",
+   "actor": "LinkedIn, WebFetch and Chrome",
+   "status": "ok",
+   "items": 3,
+   "notes": "Pandora, Oatly and SAS checked"
+  }
+ ],
+ "dream": [
+  {
+   "name": "Pandora",
+   "hit": true,
+   "roles": "Specialist, Brand Strategy (permanent) and Specialist, Global Brand Strategy (interim), both on the board, plus last week's Specialist, Brand Planning."
+  },
+  {
+   "name": "Oatly",
+   "hit": false,
+   "roles": "No brand, communications or events roles in Copenhagen or Malmö; current openings are sales, supply chain, Helsinki and US roles."
+  },
+  {
+   "name": "SAS",
+   "hit": false,
+   "roles": "Kastrup openings are pilots, payroll, pricing and technical roles only."
+  }
+ ],
+ "jobs": [
+  {
+   "id": "linkedin-4497988843",
+   "grade": "A",
+   "track": "brand",
+   "country": "DK",
+   "title": "Specialist, Brand Strategy",
+   "company": "Pandora",
+   "location": "Copenhagen",
+   "workModel": "On-site",
+   "salary": "",
+   "posted": "9 Dec 2026",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4497988843/",
+   "notes": "Your dream company, and a permanent role: lead brand campaigns end to end, write creative briefs and shape go-to-market communications for Pandora's global brand. No minimum years and no Danish asked, and consumer brand experience (FMCG, lifestyle) is preferred, which your RXBAR and PepsiCo time covers. Lead with your CBS brand management master and the Actimo launches; about 70 applicants so far, so apply this week.",
+   "scanDate": "2026-12-10",
+   "verified": true,
+   "dreamCompany": true
+  },
+  {
+   "id": "linkedin-4497956056",
+   "grade": "A",
+   "track": "brand",
+   "country": "DK",
+   "title": "Project Manager - Corporate Brand Team",
+   "company": "Novo Nordisk",
+   "location": "Bagsværd (Gladsaxe)",
+   "workModel": "",
+   "salary": "DKK 570,200 to 838,100 a year (about 47,500 to 69,800 a month)",
+   "posted": "9 Dec 2026",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4497956056/",
+   "notes": "Keep the Novo brand machine running: budgets, processes and timelines for the corporate brand team, plus leading priority brand initiatives. They ask for 3 to 4 years in a corporate or agency setting and a communication or marketing degree, and the published salary sits well inside your range. Lead with how you ran 17 events and 20+ partnerships end to end at Imagine5 on time and budget; they also want clear examples of how you use AI at work.",
+   "scanDate": "2026-12-10",
+   "verified": true,
+   "dreamCompany": false
+  },
+  {
+   "id": "linkedin-4499846551",
+   "grade": "B",
+   "track": "comms",
+   "country": "DK",
+   "title": "Senior Communications Partner, Market-Leading Global Company",
+   "company": "Hansen Toft (for a confidential client)",
+   "location": "Copenhagen area",
+   "workModel": "",
+   "salary": "",
+   "posted": "8 Dec 2026",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4499846551/",
+   "notes": "A newly created in-house corporate comms role with broad ownership of corporate branding, visual identity and comms production, English only. Lead with your current role's international positioning work and your eye for visual storytelling. Honest gap: part of the job is researching regulatory and legislative developments, which is new for you. The company is named only during the process (recruiter Hansen Toft).",
+   "scanDate": "2026-12-10",
+   "verified": true,
+   "dreamCompany": false
+  },
+  {
+   "id": "linkedin-4497466396",
+   "grade": "B",
+   "track": "brand",
+   "country": "DK",
+   "title": "Specialist, Global Brand Strategy - Interim",
+   "company": "Pandora",
+   "location": "Copenhagen",
+   "workModel": "On-site",
+   "salary": "",
+   "posted": "8 Dec 2026",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4497466396/",
+   "notes": "The same brand strategy job as the permanent Pandora role, but as an interim contract from January to August 2027. Worth applying to both: the interim one is a realistic way into your dream company. Gap: fixed term.",
+   "scanDate": "2026-12-10",
+   "verified": true,
+   "dreamCompany": true
+  },
+  {
+   "id": "hub-learningbank-lead-product-marketing-manager",
+   "grade": "B",
+   "track": "brand",
+   "country": "DK",
+   "title": "Lead Product Marketing Manager",
+   "company": "Learningbank",
+   "location": "Copenhagen (Amager)",
+   "workModel": "Flexible, shared office day on Thursdays",
+   "salary": "Competitive",
+   "posted": "Not shown",
+   "source": "The Hub",
+   "url": "https://thehub.io/jobs/6aff8da6c0b7b1e5e0d1f85d",
+   "notes": "Own positioning, launch stories and sales enablement at a workforce learning software company, English first. This is very close to your Actimo by Kahoot! product marketing work (also employee-facing software), and they want someone who can make video. Gap: it is a Lead title and they want proof of B2B software launches with results, so quantify the Actimo launches.",
+   "scanDate": "2026-12-10",
+   "verified": true,
+   "dreamCompany": false
+  },
+  {
+   "id": "hub-understory-product-marketing-lead",
+   "grade": "B",
+   "track": "brand",
+   "country": "DK",
+   "title": "Product Marketing Lead",
+   "company": "Understory",
+   "location": "Copenhagen, Aarhus or Barcelona",
+   "workModel": "Office first",
+   "salary": "Salary plus warrants",
+   "posted": "Not shown",
+   "source": "The Hub",
+   "url": "https://thehub.io/jobs/6afb99f290d7a052b925ce9c",
+   "notes": "Build product marketing from scratch at a booking and payments startup for experience businesses, reporting to the CEO and running the 2027 spring launch. They say depth matters more than years. Lead with the Actimo launches and website relaunch. Gaps: office-first culture with little home working, and pricing and SMB sales experience are pluses you do not have.",
+   "scanDate": "2026-12-10",
+   "verified": true,
+   "dreamCompany": false
+  },
+  {
+   "id": "linkedin-4499015469",
+   "grade": "B",
+   "track": "brand",
+   "country": "DK",
+   "title": "Category Marketing Manager | Kids (Maternity Cover)",
+   "company": "Boozt",
+   "location": "Copenhagen",
+   "workModel": "",
+   "salary": "",
+   "posted": "8 Dec 2026",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4499015469/",
+   "notes": "Set the marketing direction for the Kids category across Boozt's Nordic markets and turn it into integrated campaigns, English as company language. Lead with your campaign work and RXBAR market insight background. Gaps: maternity cover from January 2027, and they want 5 to 7 years in category or retail marketing, which is more commercial than your profile. Only about 13 applicants so far.",
+   "scanDate": "2026-12-10",
+   "verified": true,
+   "dreamCompany": false
+  },
+  {
+   "id": "linkedin-4479440331",
+   "grade": "B",
+   "track": "brand",
+   "country": "DK",
+   "title": "Product Marketing Manager",
+   "company": "Zensai",
+   "location": "Copenhagen",
+   "workModel": "",
+   "salary": "",
+   "posted": "4 Dec 2026",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4479440331/",
+   "notes": "Product marketing for an employee learning and wellbeing software company, working across product, sales and customer success. Your Actimo by Kahoot! product marketing is directly relevant. Gap: they ask for 3+ years of product marketing in B2B SaaS, and over 100 people have applied, so tailor your CV tightly to it.",
+   "scanDate": "2026-12-10",
+   "verified": true,
+   "dreamCompany": false
+  },
+  {
+   "id": "jobindex-polar-latitudes-email-marketing-communication-specialist",
+   "grade": "B",
+   "track": "comms",
+   "country": "DK",
+   "title": "Email Marketing & Communication Specialist",
+   "company": "Polar Latitudes Expeditions",
+   "location": "Copenhagen V",
+   "workModel": "Copenhagen preferred, remote possible",
+   "salary": "Competitive",
+   "posted": "7 Dec 2026",
+   "source": "Jobindex",
+   "url": "https://www.jobindex.dk/jobannonce/r14139988/email-marketing-communication-specialist",
+   "notes": "Own email marketing and support PR and media relations for a polar expedition cruise brand that is building a new global brand after a merger, with teams in the USA and Australia. Purpose and travel angle fit you, and your Mailchimp and Brevo experience counts. Gaps: email and HubSpot automation is the main job, and pay may sit under your 39k floor (inferred). Deadline 23 December.",
+   "scanDate": "2026-12-10",
+   "verified": true,
+   "dreamCompany": false
+  },
+  {
+   "id": "jobindex-arla-brand-manager-mypc",
+   "grade": "B",
+   "track": "brand",
+   "country": "DK",
+   "title": "Brand Manager MYPC - Copenhagen",
+   "company": "Arla Foods",
+   "location": "Copenhagen V",
+   "workModel": "",
+   "salary": "",
+   "posted": "23 Nov 2026",
+   "source": "Jobindex",
+   "url": "https://www.jobindex.dk/jobannonce/h1718684/brand-manager-mypc-copenhagen",
+   "notes": "Build Arla brands such as Puck and Dano in distributor markets like Cyprus, Bulgaria and Southern Africa, with 20 to 25 travel days a year and English as the requirement. Lead with your RXBAR field marketing and PepsiCo FMCG experience plus your CBS master. Gap: it is commercial category management (pricing, innovation, volume targets) more than storytelling. Posted 23 November, so apply soon.",
+   "scanDate": "2026-12-10",
+   "verified": true,
+   "dreamCompany": false
+  },
+  {
+   "id": "linkedin-4500017562",
+   "grade": "B",
+   "track": "brand",
+   "country": "DK",
+   "title": "Marketing Manager (m/f/d)",
+   "company": "Danfoss",
+   "location": "Copenhagen (or Nordborg, Hamburg)",
+   "workModel": "",
+   "salary": "",
+   "posted": "8 Dec 2026",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4500017562/",
+   "notes": "Lead marketing for Danfoss's valve and pump business and turn it into campaigns that help sales. Lead with your 7+ years across product marketing, events and campaigns. Gap: they prefer B2B industrial or technical marketing experience, and you would need to show you can learn a technical product fast.",
+   "scanDate": "2026-12-10",
+   "verified": true,
+   "dreamCompany": false
+  },
+  {
+   "id": "linkedin-4499476016",
+   "grade": "X",
+   "track": "comms",
+   "country": "DK",
+   "title": "Senior Program Manager, Strategic Communication",
+   "company": "Danfoss",
+   "location": "Copenhagen",
+   "workModel": "",
+   "salary": "",
+   "posted": "8 Dec 2026",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4499476016/",
+   "notes": "Shown once so you can see the filter at work: a strong strategic comms role in Danfoss corporate communications, but it asks for native-level Danish and English writing. Not one to apply for now.",
+   "scanDate": "2026-12-10",
+   "verified": true,
+   "dreamCompany": false
+  },
+  {
+   "id": "linkedin-4496940420",
+   "removed": true
+  },
+  {
+   "id": "linkedin-4497239932",
+   "removed": true
+  },
+  {
+   "id": "linkedin-4495501980",
+   "removed": true
+  },
+  {
+   "id": "linkedin-4495409283",
+   "removed": true
+  },
+  {
+   "id": "linkedin-4495331391",
+   "removed": true
+  }
+ ]
+}
