@@ -1,0 +1,321 @@
+{
+ "meta": {
+  "lastScan": "2026-12-16",
+  "gradeA": 2,
+  "gradeB": 8,
+  "passedVerification": 11,
+  "notes": "Start with Flügger's Product Marketing Specialist, and send Carlsberg's Digital Communications Specialist before its 20 December deadline. Pandora's permanent Brand Strategy role has closed, but the interim one and two other Pandora roles are open. Demant's AI Community role closes 17 December."
+ },
+ "health": [
+  {
+   "source": "LinkedIn (Copenhagen area and EU remote)",
+   "actor": "curious_coder/linkedin-jobs-scraper",
+   "status": "ok",
+   "items": 300,
+   "notes": "17 searches over 8 days, 300 unique. 122 dropped as Danish-language, 27 outside the Copenhagen area, 1 already on the board; the other 150 were screened by title and requirements. No remote EU role was a fit"
+  },
+  {
+   "source": "Jobindex",
+   "actor": "blackfalcondata/jobindex-scraper",
+   "status": "ok",
+   "items": 100,
+   "notes": "All six English queries ran (Greater Copenhagen). 75 were Danish-language ads; &Tradition and European Sperm Bank kept"
+  },
+  {
+   "source": "The Hub",
+   "actor": "WebFetch and Chrome",
+   "status": "ok",
+   "items": 61,
+   "notes": "Framna kept. KIME Marketing Lead and Teton Product Marketing ask for more B2B marketing years than you have"
+  },
+  {
+   "source": "climate.jobs Denmark",
+   "actor": "WebFetch",
+   "status": "ok",
+   "items": 10,
+   "notes": "Nothing new in your lane; 37 more listings sit behind a paywall"
+  },
+  {
+   "source": "Dream company career pages",
+   "actor": "Chrome",
+   "status": "ok",
+   "items": 3,
+   "notes": "Pandora, Oatly and SAS checked directly"
+  }
+ ],
+ "dream": [
+  {
+   "name": "Pandora",
+   "hit": true,
+   "roles": "Senior Manager, Campaigns - Collaborations (new), Specialist, Global Brand Strategy (interim) and Specialist, Brand Planning. The permanent Brand Strategy role has closed."
+  },
+  {
+   "name": "Oatly",
+   "hit": false,
+   "roles": "Nothing in Denmark. Malmö has only finance and IT roles, and the one brand role is in Helsinki."
+  },
+  {
+   "name": "SAS",
+   "hit": false,
+   "roles": "Kastrup openings are payroll, pricing, pilots, a porter and a mechanic apprentice."
+  }
+ ],
+ "jobs": [
+  {
+   "id": "linkedin-4501499828",
+   "grade": "A",
+   "track": "brand",
+   "country": "DK",
+   "title": "Product Marketing Specialist",
+   "company": "Flügger",
+   "location": "Rødovre",
+   "workModel": "On-site",
+   "salary": "",
+   "posted": "15 Dec 2026",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4501499828/",
+   "notes": "Shape the product stories, names, claims and launches for a Danish paint brand, across packaging, retail, digital and campaigns. It is a permanent Specialist role, no minimum years are stated and English is the main written language; colleagues also speak Nordic languages, so your Danish helps. Lead with your product launches and your brand management master. Gap: experience with paint, building materials or retail is a strong advantage. Deadline 13 January 2027.",
+   "scanDate": "2026-12-16",
+   "verified": true,
+   "dreamCompany": false
+  },
+  {
+   "id": "linkedin-4500142154",
+   "grade": "A",
+   "track": "brand",
+   "country": "DK",
+   "title": "Senior Marketing Manager - turn brand plans into action",
+   "company": "Coloplast",
+   "location": "Humlebæk",
+   "workModel": "On-site",
+   "salary": "",
+   "posted": "11 Dec 2026",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4500142154/",
+   "notes": "Reopened: this is the same role that was on your board last week. The old ad closed and Coloplast posted it again on 11 December, so there is still time if you have not applied. Launches and campaigns for markets worldwide, 15 to 20 travel days a year and Danish not required. Lead with your product launches and customer conferences. Gap: it is wound care, a regulated medtech field that is new to you.",
+   "scanDate": "2026-12-16",
+   "verified": true,
+   "dreamCompany": false
+  },
+  {
+   "id": "linkedin-4499150423",
+   "grade": "B",
+   "track": "comms",
+   "country": "DK",
+   "title": "Digital Communications Specialist (maternity cover)",
+   "company": "Carlsberg Group",
+   "location": "Copenhagen (Valby)",
+   "workModel": "On-site",
+   "salary": "Annual bonus, salary not shown",
+   "posted": "11 Dec 2026",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4499150423/",
+   "notes": "External digital communications for a global group: campaigns, a social ambassador programme, LinkedIn advice for top leaders and the corporate website. Fluent English is the only language asked for, and video skills are a plus. Lead with your strategic comms work for senior leaders and your video series. Gaps: it is a 10 month contract from 1 February 2027, and they want experience running a corporate website. Deadline 20 December with interviews already in December, so apply first.",
+   "scanDate": "2026-12-16",
+   "verified": true,
+   "dreamCompany": false
+  },
+  {
+   "id": "jobindex-and-tradition-pr-communications-coordinator",
+   "grade": "B",
+   "track": "comms",
+   "country": "DK",
+   "title": "PR and Communications Coordinator",
+   "company": "&Tradition",
+   "location": "Copenhagen K",
+   "workModel": "",
+   "salary": "",
+   "posted": "10 Dec 2026",
+   "source": "Jobindex",
+   "url": "https://www.jobindex.dk/jobannonce/h1723941",
+   "notes": "A hands-on mix of PR, social media, showroom events, exhibitions and product launches at an international Danish design brand. Excellent English is asked for and Danish is not mentioned. Lead with the events you ran end to end and your press release and website work. Gap: it is a Coordinator title with some admin support, so pay may sit under your 39k floor (inferred). Deadline 12 January 2027, interviews run on an ongoing basis.",
+   "scanDate": "2026-12-16",
+   "verified": true,
+   "dreamCompany": false
+  },
+  {
+   "id": "linkedin-4500753292",
+   "grade": "B",
+   "track": "brand",
+   "country": "DK",
+   "title": "Senior Manager, Campaigns - Collaborations",
+   "company": "Pandora",
+   "location": "Copenhagen V",
+   "workModel": "On-site",
+   "salary": "",
+   "posted": "15 Dec 2026",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4500753292/",
+   "notes": "Your dream company: lead Pandora's global collaboration and partnership campaigns from strategy to launch. Lead with the 20+ brand partnerships you built and your campaign work. Honest gap: this is a stretch, they want experience leading a team and running major collaboration campaigns on a global scale. No Danish requirement in the ad and about 60 people have clicked apply.",
+   "scanDate": "2026-12-16",
+   "verified": true,
+   "dreamCompany": true
+  },
+  {
+   "id": "linkedin-4499182329",
+   "grade": "B",
+   "track": "community",
+   "country": "DK",
+   "title": "Senior Manager, Community Engagement",
+   "company": "the LEGO Group",
+   "location": "Copenhagen area",
+   "workModel": "Hybrid, up to two days from home",
+   "salary": "Bonus scheme, salary not shown",
+   "posted": "11 Dec 2026",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4499182329/",
+   "notes": "Own community strategy for BrickLink, LEGO's marketplace and design platform for adult fans, including fan conventions and forums. No minimum years and no Danish requirement in the ad. Lead with your events and community management experience. Honest gap: a senior title, and they want proof that you have handled sensitive topics in an online or fan community. Interviews run in January and February 2027.",
+   "scanDate": "2026-12-16",
+   "verified": true,
+   "dreamCompany": false
+  },
+  {
+   "id": "linkedin-4500800956",
+   "grade": "B",
+   "track": "events",
+   "country": "DK",
+   "title": "Studio Event Manager",
+   "company": "BLAST",
+   "location": "Copenhagen area (Priorparken studio)",
+   "workModel": "Hybrid",
+   "salary": "",
+   "posted": "10 Dec 2026",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4500800956/",
+   "notes": "Run the studio during live esports shows: suppliers, catering, hotels, transport and budgets, and later renting the studio out to outside clients. Fluent English and live event experience are what they ask for. Lead with the 17 events you ran end to end. Gaps: it is operations more than marketing, and late nights and weekends are part of the job, which may clash with your work-life balance priority.",
+   "scanDate": "2026-12-16",
+   "verified": true,
+   "dreamCompany": false
+  },
+  {
+   "id": "linkedin-4503044875",
+   "grade": "B",
+   "track": "brand",
+   "country": "DK",
+   "title": "Social Media Manager",
+   "company": "Veo Technologies",
+   "location": "Copenhagen",
+   "workModel": "On-site",
+   "salary": "",
+   "posted": "16 Dec 2026",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4503044875/",
+   "notes": "Own all social channels and a creator programme for an AI sports camera company, with your own budget. They say no degree or agency years are needed and want to see things you have made, so lead with your video series and social campaigns. Gap: they want someone who loves football and films and edits a lot. Posted today, and they review applications as they come in.",
+   "scanDate": "2026-12-16",
+   "verified": true,
+   "dreamCompany": false
+  },
+  {
+   "id": "hub-framna-copywriter-content-lead",
+   "grade": "B",
+   "track": "brand",
+   "country": "DK",
+   "title": "Copywriter and Content Lead",
+   "company": "Framna",
+   "location": "Copenhagen",
+   "workModel": "Studio based",
+   "salary": "Competitive",
+   "posted": "Not shown",
+   "source": "The Hub",
+   "url": "https://thehub.io/jobs/6ad8008e27cdd81217307810",
+   "notes": "Run the editorial calendar, articles, social and campaign copy for a digital product studio, in a global marketing team with English as the working language. Lead with your storytelling and content strategy work. Gap: they ask for 5+ years in agencies or marketing teams with B2B writing such as case studies and articles, so bring writing samples.",
+   "scanDate": "2026-12-16",
+   "verified": true,
+   "dreamCompany": false
+  },
+  {
+   "id": "jobindex-european-sperm-bank-marketing-project-coordinator",
+   "grade": "B",
+   "track": "events",
+   "country": "DK",
+   "title": "Marketing Project Coordinator, Donor Recruitment",
+   "company": "European Sperm Bank",
+   "location": "Copenhagen N",
+   "workModel": "",
+   "salary": "",
+   "posted": "7 Dec 2026",
+   "source": "Jobindex",
+   "url": "https://www.jobindex.dk/jobannonce/h1722819",
+   "notes": "Run your own projects, such as Pride activities and student activations, and keep campaigns on track across three countries, with some travel to Hamburg and Amsterdam. Fluent English is required and Danish is only a plus. Lead with your event and project management. Gap: they ask for 1 to 3 years of experience, so it is below your level and pay may sit under your 39k floor (inferred).",
+   "scanDate": "2026-12-16",
+   "verified": true,
+   "dreamCompany": false
+  },
+  {
+   "id": "linkedin-4501816171",
+   "grade": "X",
+   "track": "comms",
+   "country": "DK",
+   "title": "Corporate Communications Officer",
+   "company": "Flügger",
+   "location": "Rødovre",
+   "workModel": "On-site",
+   "salary": "",
+   "posted": "15 Dec 2026",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4501816171/",
+   "notes": "Shown once so you can see the filter at work: a good corporate comms role asking for only 2 years of experience, but you need to be a skilled writer and editor in Danish as well as English. The Product Marketing Specialist role at the same company is the better route.",
+   "scanDate": "2026-12-16",
+   "verified": true,
+   "dreamCompany": false
+  },
+  {
+   "id": "linkedin-4498218339",
+   "grade": "A",
+   "track": "brand",
+   "country": "DK",
+   "title": "Social & Content Marketing Manager",
+   "company": "GetWhy",
+   "location": "Copenhagen",
+   "workModel": "",
+   "salary": "",
+   "posted": "3 Dec 2026",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4498218339/",
+   "notes": "Own the brand on social and digital channels at a Copenhagen AI insights scaleup and turn campaigns into activations. The 3 to 5 years they ask for fits you well; lead with your multi-format campaign work and product launches. Gap: it is social-first, so show concrete channel results.",
+   "scanDate": "2026-12-07",
+   "verified": true,
+   "dreamCompany": false
+  },
+  {
+   "id": "linkedin-4495330282",
+   "removed": true
+  },
+  {
+   "id": "linkedin-4496207476",
+   "removed": true
+  },
+  {
+   "id": "linkedin-4495991880",
+   "removed": true
+  },
+  {
+   "id": "linkedin-4497302933",
+   "removed": true
+  },
+  {
+   "id": "linkedin-4497988843",
+   "removed": true
+  },
+  {
+   "id": "linkedin-4499015469",
+   "removed": true
+  },
+  {
+   "id": "linkedin-4479440331",
+   "removed": true
+  },
+  {
+   "id": "linkedin-4500017562",
+   "removed": true
+  },
+  {
+   "id": "linkedin-4499476016",
+   "removed": true
+  },
+  {
+   "id": "jobindex-arla-brand-manager-mypc",
+   "removed": true
+  }
+ ]
+}
