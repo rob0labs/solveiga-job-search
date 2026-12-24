@@ -1,0 +1,241 @@
+{
+ "meta": {
+  "lastScan": "2026-12-24",
+  "gradeA": 2,
+  "gradeB": 5,
+  "passedVerification": 8,
+  "notes": "Start with Novo Nordisk's social content role, which suits your video work, and the JOE & THE JUICE partnerships role. Tourism Ireland closes 5 January and has the travel you asked for. Jobindex is closed over Christmas, so its listings get a fresh check next week."
+ },
+ "health": [
+  {
+   "source": "LinkedIn (Copenhagen area and EU remote)",
+   "actor": "curious_coder/linkedin-jobs-scraper",
+   "status": "ok",
+   "items": 324,
+   "notes": "17 searches over 8 days, 324 unique. 138 dropped as Danish-language, 25 outside the Copenhagen area, 67 by title; the other 88 were screened by requirements. One EU remote events role kept"
+  },
+  {
+   "source": "Jobindex",
+   "actor": "blackfalcondata/jobindex-scraper",
+   "status": "failed",
+   "items": 0,
+   "notes": "Jobindex is offline over Christmas, so the scraper returned nothing. Its two listings on your board could not be rechecked this week"
+  },
+  {
+   "source": "The Hub",
+   "actor": "WebFetch and Chrome",
+   "status": "ok",
+   "items": 31,
+   "notes": "Photoncycle Storyteller and GoWish Content Producer both need fluent Danish; Donkey Republic too"
+  },
+  {
+   "source": "climate.jobs Denmark",
+   "actor": "WebFetch",
+   "status": "ok",
+   "items": 10,
+   "notes": "Nothing new in your lane; 34 more listings sit behind a paywall"
+  },
+  {
+   "source": "Dream company career pages",
+   "actor": "WebSearch, WebFetch and Chrome",
+   "status": "ok",
+   "items": 3,
+   "notes": "Pandora, Oatly and SAS checked"
+  }
+ ],
+ "dream": [
+  {
+   "name": "Pandora",
+   "hit": true,
+   "roles": "Senior Manager, Copy & Content (new). Senior Manager, Campaigns - Collaborations is still open. Specialist, Brand Planning and the interim Global Brand Strategy role have closed."
+  },
+  {
+   "name": "Oatly",
+   "hit": false,
+   "roles": "Nothing in Denmark or Malmö in communications or brand; the one brand role is in Dublin."
+  },
+  {
+   "name": "SAS",
+   "hit": false,
+   "roles": "No open communications or marketing role in Kastrup; the Digital Campaign and Content Manager role has been filled."
+  }
+ ],
+ "jobs": [
+  {
+   "id": "linkedin-4502517106",
+   "grade": "A",
+   "track": "brand",
+   "country": "DK",
+   "title": "Associate Content Manager - Social Media",
+   "company": "Novo Nordisk",
+   "location": "Bagsværd",
+   "workModel": "On-site",
+   "salary": "DKK 570,200 to 838,100 a year (posted range)",
+   "posted": "18 Dec 2026",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4502517106/",
+   "notes": "You would be the hands-on creator behind Novo Nordisk's corporate and executive stories: concepts, scripts, storyboards, filming, editing and delivery, with some travel abroad. Lead with your circular economy video series and your Actimo by Kahoot! video and podcast scripts, and mention your FMCG time at RXBAR, which the ad asks for. Gap: it wants agency or global-company corporate content experience, so frame your conference and product launch content as corporate storytelling. The posted salary sits well above your floor.",
+   "scanDate": "2026-12-24",
+   "verified": true,
+   "dreamCompany": false
+  },
+  {
+   "id": "linkedin-4505927323",
+   "grade": "A",
+   "track": "community",
+   "country": "DK",
+   "title": "Partnership Manager",
+   "company": "JOE & THE JUICE",
+   "location": "Copenhagen",
+   "workModel": "",
+   "salary": "",
+   "posted": "23 Dec 2026",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4505927323/",
+   "notes": "Brand deals, event sponsorships and loyalty moments for a global brand, supporting the Director of Partnerships. English is the working language and Danish is only a plus. Lead with the 20+ brand partnerships you built at Imagine5 and the events you ran end to end. Gap: you would draft partnership contracts with Legal and own merch and loyalty budgets, so show a deal where you managed terms and spend.",
+   "scanDate": "2026-12-24",
+   "verified": true,
+   "dreamCompany": false
+  },
+  {
+   "id": "linkedin-4492450350",
+   "grade": "B",
+   "track": "comms",
+   "country": "DK",
+   "title": "Publicity and Partnerships Manager Northern Europe",
+   "company": "Tourism Ireland",
+   "location": "Copenhagen",
+   "workModel": "",
+   "salary": "Irish public pay scale, point 1 (figure not posted)",
+   "posted": "17 Dec 2026",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4492450350/",
+   "notes": "Lead PR and partnerships for Ireland as a destination across the Nordics, the Netherlands and Belgium, with travel, press events and industry functions built in. It fits your international positioning and partnership work and your wish for travel. Gap: it asks you to lead a team and manage PR agencies and media relations, which you have done less of. Lead with your delegation and partner work and your 17 events. Closes 5 January 2027 at 12:00 GMT.",
+   "scanDate": "2026-12-24",
+   "verified": true,
+   "dreamCompany": false
+  },
+  {
+   "id": "linkedin-4503554713",
+   "grade": "B",
+   "track": "events",
+   "country": "REMOTE",
+   "title": "Event & Trade Show Manager",
+   "company": "Nextcloud",
+   "location": "Remote (European Union)",
+   "workModel": "Remote",
+   "salary": "",
+   "posted": "23 Dec 2026",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4503554713/",
+   "notes": "Own a portfolio of international B2B trade shows end to end, from strategy and booth production to on-site work and reporting, fully remote with event travel. It asks for 3+ years of event management, which you clearly have. Gap: hands-on B2B trade show and booth experience in tech; lead with the two 250+ customer conferences at Actimo by Kahoot! and your 17 events at Imagine5. Over 100 applicants already, so apply early.",
+   "scanDate": "2026-12-24",
+   "verified": true,
+   "dreamCompany": false
+  },
+  {
+   "id": "linkedin-4505142468",
+   "grade": "B",
+   "track": "comms",
+   "country": "DK",
+   "title": "Senior Communications Manager",
+   "company": "atNorth",
+   "location": "Skovlunde",
+   "workModel": "",
+   "salary": "",
+   "posted": "22 Dec 2026",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4505142468/",
+   "notes": "Corporate communications and narrative for a fast-growing Nordic data center company, working with sustainability, site development and public affairs. Gap: it asks for about 8 to 12 years and strong media relations, so this is a stretch from your 7+ years. Lead with your strategic communications and international positioning work and anything you have done with press.",
+   "scanDate": "2026-12-24",
+   "verified": true,
+   "dreamCompany": false
+  },
+  {
+   "id": "linkedin-4504840226",
+   "grade": "B",
+   "track": "community",
+   "country": "DK",
+   "title": "Marketing and Community Consultant",
+   "company": "Will & Agency / PUBLIKUM",
+   "location": "Copenhagen",
+   "workModel": "",
+   "salary": "",
+   "posted": "21 Dec 2026",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4504840226/",
+   "notes": "Own marketing and communication for a culture and audience insight company and turn its global panel into an active community around film, museums and gaming. Creative, hands-on and close to your community and content work. Gaps: fixed term until 28 February 2028 (extension possible) and the level suggests pay may sit under your floor (inferred). Lead with Imagine5 community building and your video series.",
+   "scanDate": "2026-12-24",
+   "verified": true,
+   "dreamCompany": false
+  },
+  {
+   "id": "linkedin-4502573908",
+   "grade": "B",
+   "track": "brand",
+   "country": "DK",
+   "title": "Senior Manager, Copy & Content",
+   "company": "Pandora",
+   "location": "Copenhagen V",
+   "workModel": "",
+   "salary": "",
+   "posted": "19 Dec 2026",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4502573908/",
+   "notes": "A dream-company role leading Pandora's global copy team, setting copy frameworks and championing creative copy across campaigns. Honest stretch: it is a people-lead role for senior copywriters, and your writing sits more in comms, scripts and press releases than in pure brand copy. Worth a tailored application if you want a foot in at Pandora; lead with your brand management master and campaign content.",
+   "scanDate": "2026-12-24",
+   "verified": true,
+   "dreamCompany": true
+  },
+  {
+   "id": "linkedin-4504803152",
+   "grade": "X",
+   "track": "comms",
+   "country": "DK",
+   "title": "Communication & Engagement Specialist",
+   "company": "Danske Bank",
+   "location": "Copenhagen",
+   "workModel": "",
+   "salary": "",
+   "posted": "21 Dec 2026",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4504803152/",
+   "notes": "Shown once so you can see the filter at work: the role matches your comms and engagement profile, but it asks for excellent written and spoken Danish as well as English.",
+   "scanDate": "2026-12-24",
+   "verified": true,
+   "dreamCompany": false
+  },
+  {
+   "id": "linkedin-4495700864",
+   "removed": true
+  },
+  {
+   "id": "linkedin-4496375428",
+   "removed": true
+  },
+  {
+   "id": "linkedin-4497466396",
+   "removed": true
+  },
+  {
+   "id": "linkedin-4500142154",
+   "removed": true
+  },
+  {
+   "id": "linkedin-4497545737",
+   "removed": true
+  },
+  {
+   "id": "linkedin-4499150423",
+   "removed": true
+  },
+  {
+   "id": "jobindex-polar-latitudes-email-marketing-communication-specialist",
+   "removed": true
+  },
+  {
+   "id": "linkedin-4501816171",
+   "removed": true
+  }
+ ]
+}
