@@ -1,0 +1,217 @@
+{
+ "meta": {
+  "lastScan": "2026-12-30",
+  "gradeA": 1,
+  "gradeB": 6,
+  "passedVerification": 8,
+  "notes": "Start with Canonical's remote Content Marketing Manager role: the experience range fits you and it is fully remote with team travel a few times a year. Pandora's Senior Copywriter closes 4 January, so look at it first if you want a foot in there. n8n's remote events role suits your video and event production work."
+ },
+ "health": [
+  {
+   "source": "LinkedIn (Copenhagen area and EU remote)",
+   "actor": "curious_coder/linkedin-jobs-scraper",
+   "status": "ok",
+   "items": 340,
+   "notes": "17 searches over 8 days returned 340 listings. Most were Danish-language, outside the Copenhagen area or off-track. One EU remote events role kept and one Danish-language comms role shown once"
+  },
+  {
+   "source": "Jobindex",
+   "actor": "blackfalcondata/jobindex-scraper",
+   "status": "ok",
+   "items": 100,
+   "notes": "All six English searches ran. Most relevant ads are in Danish (e-conomic, Red Barnet, IDA, Bellagroup). The &Tradition PR and Communications Coordinator ad is still live, deadline 12 January"
+  },
+  {
+   "source": "The Hub",
+   "actor": "WebFetch",
+   "status": "ok",
+   "items": 29,
+   "notes": "KIME Marketing Lead kept. Light's DACH role needs native German; Photoncycle still needs Danish"
+  },
+  {
+   "source": "climate.jobs Denmark",
+   "actor": "WebFetch",
+   "status": "ok",
+   "items": 10,
+   "notes": "Nothing new in your lane; the rest of the Denmark listings sit behind a paywall"
+  },
+  {
+   "source": "Dream company career pages",
+   "actor": "WebSearch and WebFetch",
+   "status": "ok",
+   "items": 3,
+   "notes": "Pandora, Oatly and SAS checked on their own career sites"
+  }
+ ],
+ "dream": [
+  {
+   "name": "Pandora",
+   "hit": true,
+   "roles": "Senior Copywriter (new, closes 4 January 2027). Senior Manager, Copy & Content is still open. Senior Manager, Campaigns - Collaborations and Manager, Brand Management are no longer listed."
+  },
+  {
+   "name": "Oatly",
+   "hit": false,
+   "roles": "Nothing in Denmark or Malmö in communications or brand; the one brand role is in Dublin."
+  },
+  {
+   "name": "SAS",
+   "hit": false,
+   "roles": "No open communications or marketing role in Kastrup this week."
+  }
+ ],
+ "jobs": [
+  {
+   "id": "canonical-content-marketing-manager",
+   "grade": "A",
+   "track": "brand",
+   "country": "REMOTE",
+   "title": "Content Marketing Manager",
+   "company": "Canonical",
+   "location": "Home based, EMEA",
+   "workModel": "Remote",
+   "salary": "",
+   "posted": "Open 30 Dec 2026",
+   "source": "Canonical careers",
+   "url": "https://canonical.com/careers/8046372",
+   "notes": "Own the content strategy and calendar for the company behind Ubuntu, reporting to the Head of Communications. It asks for 2 to 7 years and a written portfolio, which you have, and the team meets in person two to four times a year abroad. Gap: B2B tech and SEO are nice to have, not required. Lead with your content and brand work at Actimo by Kahoot! and your own portfolio.",
+   "scanDate": "2026-12-30",
+   "verified": true,
+   "dreamCompany": false
+  },
+  {
+   "id": "pandora-senior-copywriter",
+   "grade": "B",
+   "track": "brand",
+   "country": "DK",
+   "title": "Senior Copywriter",
+   "company": "Pandora",
+   "location": "Copenhagen V",
+   "workModel": "",
+   "salary": "",
+   "posted": "Closes 4 Jan 2027",
+   "source": "Pandora careers",
+   "url": "https://sapcareerssite.pandoragroup.com/job/Copenhagen-V-Senior-Copywriter/1468004833/",
+   "notes": "A dream-company role writing concepts and copy for global campaigns, social, e-commerce and CRM, working with art directors and presenting to senior leadership. No Danish is mentioned. Honest gap: it is a senior craft copywriting role, and your writing sits more in comms, scripts and press releases. Send writing samples from your campaigns and video series, and apply before 4 January.",
+   "scanDate": "2026-12-30",
+   "verified": true,
+   "dreamCompany": true
+  },
+  {
+   "id": "jobindex-ey-employer-branding-lead",
+   "grade": "B",
+   "track": "internal",
+   "country": "DK",
+   "title": "Employer Branding Lead, Talent Attraction & Acquisition Denmark",
+   "company": "EY",
+   "location": "Copenhagen Ø",
+   "workModel": "",
+   "salary": "",
+   "posted": "29 Dec 2026",
+   "source": "Jobindex",
+   "url": "https://www.jobindex.dk/vis-job/h1729414",
+   "notes": "Plan EY's employer branding events and university partnerships and decide how EY shows up in the talent market. It mixes events, partnerships and comms, which is your sweet spot, and asks for only about two years. Gap: it asks for strong communication in English and Danish. Lead with your 16 career events at DePaul and your 17 events at Imagine5. Deadline 15 January.",
+   "scanDate": "2026-12-30",
+   "verified": true,
+   "dreamCompany": false
+  },
+  {
+   "id": "lunar-senior-product-marketing-manager-b2c",
+   "grade": "B",
+   "track": "brand",
+   "country": "DK",
+   "title": "Senior Product Marketing Manager (B2C)",
+   "company": "Lunar",
+   "location": "Copenhagen",
+   "workModel": "4 days in the office",
+   "salary": "",
+   "posted": "22 Dec 2026",
+   "source": "Lunar careers",
+   "url": "https://jobs.lunar.app/jobs/8911233-senior-product-marketing-manager",
+   "notes": "Own positioning, go-to-market plans and feature launches for Lunar's consumer banking app. English is the working language and Danish is a plus. Gap: it asks for 6+ years in product marketing or a related growth, product or brand role, and only one WFH day a week. Lead with your product launches and website relaunch at Actimo by Kahoot! and your brand management master.",
+   "scanDate": "2026-12-30",
+   "verified": true,
+   "dreamCompany": false
+  },
+  {
+   "id": "canonical-storytelling-and-narrative-lead",
+   "grade": "B",
+   "track": "brand",
+   "country": "REMOTE",
+   "title": "Storytelling and narrative lead",
+   "company": "Canonical",
+   "location": "Home based, EMEA",
+   "workModel": "Remote",
+   "salary": "",
+   "posted": "Open 30 Dec 2026",
+   "source": "Canonical careers",
+   "url": "https://canonical.com/careers/8288908",
+   "notes": "Lead Canonical's content marketing team and the story behind its brand, fully remote with team travel a few times a year. Gap: it asks for 5+ years in content plus 2+ years as a manager or team lead, and applied SEO knowledge. Apply here only alongside the Content Marketing Manager role, leading with your strategic comms and content work.",
+   "scanDate": "2026-12-30",
+   "verified": true,
+   "dreamCompany": false
+  },
+  {
+   "id": "hub-kime-marketing-lead",
+   "grade": "B",
+   "track": "brand",
+   "country": "DK",
+   "title": "Marketing Lead",
+   "company": "KIME",
+   "location": "Copenhagen",
+   "workModel": "In office five days a week",
+   "salary": "Competitive (figure not posted)",
+   "posted": "Open 30 Dec 2026",
+   "source": "The Hub",
+   "url": "https://thehub.io/jobs/6aff8e4cc0b7b1e5e0d26ba3",
+   "notes": "Build the brand, message, content and events for a young AI search visibility startup and lead a small team. English first, Danish or Swedish a plus. Gaps: it asks for 6+ years in B2B marketing with 2+ years leading, the role also owns paid growth and pipeline numbers, and it is in the office five days a week. Lead with your positioning work and the events you ran end to end.",
+   "scanDate": "2026-12-30",
+   "verified": true,
+   "dreamCompany": false
+  },
+  {
+   "id": "linkedin-4494851919",
+   "grade": "B",
+   "track": "events",
+   "country": "REMOTE",
+   "title": "Digital Programs and Webinar Manager",
+   "company": "n8n",
+   "location": "Remote (Europe)",
+   "workModel": "Remote",
+   "salary": "",
+   "posted": "23 Dec 2026",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4494851919/",
+   "notes": "Turn n8n's webinars and live streams into a creative, always-on events program, fully remote across Europe in English. It plays to your event production, video and scripting work. Gap: it wants digital events in B2B tech that fed sales pipeline, so frame your Actimo by Kahoot! conferences and launches in pipeline terms and lead with your video series.",
+   "scanDate": "2026-12-30",
+   "verified": true,
+   "dreamCompany": false
+  },
+  {
+   "id": "linkedin-4504005898",
+   "grade": "X",
+   "track": "internal",
+   "country": "DK",
+   "title": "Communications Specialist",
+   "company": "Falck",
+   "location": "Copenhagen (Sydhavnen)",
+   "workModel": "On-site",
+   "salary": "",
+   "posted": "29 Dec 2026",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4504005898/",
+   "notes": "Shown once so you can see the filter at work: internal and change communications for Falck's Danish organisation, a good match for your comms work, but the ad is in Danish and asks you to write clear messages in Danish.",
+   "scanDate": "2026-12-30",
+   "verified": true,
+   "dreamCompany": false
+  },
+  {
+   "id": "linkedin-4504803152",
+   "removed": true
+  },
+  {
+   "id": "linkedin-4500753292",
+   "removed": true
+  }
+ ]
+}
